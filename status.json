@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:06:06Z",
+  "updated_at": "2026-12-04T09:38:42Z",
   "targets": [
     {
       "name": "1C",
@@ -8,7 +8,7 @@
       "group": "1c",
       "status": "up",
       "status_code": 200,
-      "response_ms": 656,
+      "response_ms": 577,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
@@ -221,15 +221,14 @@
       "url": "https://avtoscan42.ru",
       "type": "http",
       "group": "main",
-      "status": "slow",
+      "status": "up",
       "status_code": 200,
-      "response_ms": 2222,
+      "response_ms": 1742,
       "ssl_days_left": null,
       "error": null,
-      "last_down": "2026-12-03T18:05:58Z",
+      "last_down": null,
       "maintenance": false,
       "history": [
-        "slow",
         "down",
         "up",
         "up",
@@ -428,7 +427,8 @@
         "up",
         "slow",
         "up",
-        "slow"
+        "slow",
+        "up"
       ]
     },
     {
@@ -439,12 +439,11 @@
       "status": "up",
       "status_code": null,
       "response_ms": null,
-      "ssl_days_left": 141,
+      "ssl_days_left": 140,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "down",
         "up",
         "up",
@@ -457,6 +456,7 @@
         "up",
         "up",
         "down",
+        "up",
         "up",
         "up",
         "up",
@@ -651,15 +651,14 @@
       "url": "https://account.avtoscan42.ru",
       "type": "http",
       "group": "external",
-      "status": "slow",
+      "status": "up",
       "status_code": 200,
-      "response_ms": 2873,
+      "response_ms": 246,
       "ssl_days_left": null,
       "error": null,
-      "last_down": "2026-12-03T18:06:04Z",
+      "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -858,7 +857,8 @@
         "up",
         "up",
         "up",
-        "slow"
+        "slow",
+        "up"
       ]
     },
     {
@@ -868,7 +868,7 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1122,
+      "response_ms": 1285,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
@@ -881,7 +881,6 @@
         "up",
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -1013,6 +1012,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
