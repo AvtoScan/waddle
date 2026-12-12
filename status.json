@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:43:41Z",
+  "updated_at": "2026-12-12T18:59:22Z",
   "targets": [
     {
       "name": "1C",
@@ -8,7 +8,7 @@
       "group": "1c",
       "status": "up",
       "status_code": 200,
-      "response_ms": 645,
+      "response_ms": 537,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
@@ -221,15 +221,14 @@
       "url": "https://avtoscan42.ru",
       "type": "http",
       "group": "main",
-      "status": "slow",
+      "status": "up",
       "status_code": 200,
-      "response_ms": 2653,
+      "response_ms": 1561,
       "ssl_days_left": null,
       "error": null,
-      "last_down": "2026-12-12T03:43:38Z",
+      "last_down": null,
       "maintenance": false,
       "history": [
-        "down",
         "slow",
         "up",
         "up",
@@ -428,7 +427,8 @@
         "up",
         "up",
         "up",
-        "slow"
+        "slow",
+        "up"
       ]
     },
     {
@@ -439,7 +439,7 @@
       "status": "up",
       "status_code": null,
       "response_ms": null,
-      "ssl_days_left": 133,
+      "ssl_days_left": 132,
       "error": null,
       "last_down": null,
       "maintenance": false,
@@ -653,13 +653,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 689,
+      "response_ms": 679,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -840,6 +839,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
@@ -868,13 +868,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1402,
+      "response_ms": 1139,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -1072,6 +1071,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up"
       ]
