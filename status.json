@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T18:59:22Z",
+  "updated_at": "2026-12-13T07:56:19Z",
   "targets": [
     {
       "name": "1C",
@@ -223,13 +223,12 @@
       "group": "main",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1561,
+      "response_ms": 1593,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "slow",
         "up",
         "up",
         "up",
@@ -428,6 +427,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up"
       ]
     },
@@ -653,13 +653,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 679,
+      "response_ms": 485,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -839,6 +838,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
@@ -868,13 +868,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1139,
+      "response_ms": 1237,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -1071,6 +1070,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up"
