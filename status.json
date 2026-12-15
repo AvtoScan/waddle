@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:03:23Z",
+  "updated_at": "2026-12-15T08:36:01Z",
   "targets": [
     {
       "name": "1C",
@@ -8,7 +8,7 @@
       "group": "1c",
       "status": "up",
       "status_code": 200,
-      "response_ms": 542,
+      "response_ms": 712,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
@@ -221,18 +221,17 @@
       "url": "https://avtoscan42.ru",
       "type": "http",
       "group": "main",
-      "status": "up",
+      "status": "slow",
       "status_code": 200,
-      "response_ms": 1575,
+      "response_ms": 2116,
       "ssl_days_left": null,
       "error": null,
-      "last_down": null,
+      "last_down": "2026-12-15T08:35:57Z",
       "maintenance": false,
       "history": [
         "up",
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -428,7 +427,8 @@
         "up",
         "up",
         "slow",
-        "up"
+        "up",
+        "slow"
       ]
     },
     {
@@ -653,13 +653,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 516,
+      "response_ms": 759,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -836,6 +835,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
@@ -868,13 +868,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1207,
+      "response_ms": 1400,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -1068,6 +1067,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
