@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-16T15:15:49Z",
+  "updated_at": "2026-12-16T22:41:39Z",
   "targets": [
     {
       "name": "1C",
       "url": "http://95.190.201.194:16231/UTKEM",
       "type": "http",
       "group": "1c",
-      "status": "up",
-      "status_code": 200,
-      "response_ms": 769,
+      "status": "down",
+      "status_code": null,
+      "response_ms": null,
       "ssl_days_left": null,
-      "error": null,
-      "last_down": null,
+      "error": "timeout (>10s)",
+      "last_down": "2026-12-16T22:41:24Z",
       "maintenance": false,
       "history": [
         "up",
@@ -213,7 +213,7 @@
         "up",
         "up",
         "up",
-        "up"
+        "down"
       ]
     },
     {
@@ -221,15 +221,14 @@
       "url": "https://avtoscan42.ru",
       "type": "http",
       "group": "main",
-      "status": "slow",
+      "status": "up",
       "status_code": 200,
-      "response_ms": 2029,
+      "response_ms": 1891,
       "ssl_days_left": null,
       "error": null,
-      "last_down": "2026-12-16T15:15:45Z",
+      "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "slow",
         "up",
         "up",
@@ -428,7 +427,8 @@
         "up",
         "slow",
         "up",
-        "slow"
+        "slow",
+        "up"
       ]
     },
     {
@@ -653,13 +653,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 631,
+      "response_ms": 369,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -833,6 +832,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
@@ -866,15 +866,14 @@
       "url": "https://base.avtoscan42.ru:26502",
       "type": "http",
       "group": "external",
-      "status": "up",
-      "status_code": 200,
-      "response_ms": 1597,
+      "status": "down",
+      "status_code": null,
+      "response_ms": null,
       "ssl_days_left": null,
-      "error": null,
-      "last_down": null,
+      "error": "timeout (>10s)",
+      "last_down": "2026-12-16T22:41:39Z",
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -1073,7 +1072,8 @@
         "up",
         "up",
         "up",
-        "up"
+        "up",
+        "down"
       ]
     }
   ]
