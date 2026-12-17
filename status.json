@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:28:25Z",
+  "updated_at": "2026-12-17T15:59:53Z",
   "targets": [
     {
       "name": "1C",
@@ -8,13 +8,12 @@
       "group": "1c",
       "status": "up",
       "status_code": 200,
-      "response_ms": 883,
+      "response_ms": 760,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -213,6 +212,7 @@
         "up",
         "down",
         "up",
+        "up",
         "up"
       ]
     },
@@ -221,15 +221,14 @@
       "url": "https://avtoscan42.ru",
       "type": "http",
       "group": "main",
-      "status": "up",
+      "status": "slow",
       "status_code": 200,
-      "response_ms": 1960,
+      "response_ms": 2194,
       "ssl_days_left": null,
       "error": null,
-      "last_down": null,
+      "last_down": "2026-12-17T15:59:45Z",
       "maintenance": false,
       "history": [
-        "up",
         "slow",
         "up",
         "up",
@@ -428,7 +427,8 @@
         "slow",
         "up",
         "up",
-        "up"
+        "up",
+        "slow"
       ]
     },
     {
@@ -653,13 +653,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 706,
+      "response_ms": 751,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -830,6 +829,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
@@ -866,12 +866,12 @@
       "url": "https://base.avtoscan42.ru:26502",
       "type": "http",
       "group": "external",
-      "status": "up",
+      "status": "slow",
       "status_code": 200,
-      "response_ms": 1521,
+      "response_ms": 5050,
       "ssl_days_left": null,
       "error": null,
-      "last_down": null,
+      "last_down": "2026-12-17T15:59:53Z",
       "maintenance": false,
       "history": [
         "up",
@@ -982,7 +982,6 @@
         "up",
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -1073,7 +1072,8 @@
         "up",
         "down",
         "up",
-        "up"
+        "up",
+        "slow"
       ]
     }
   ]
