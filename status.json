@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:56:02Z",
+  "updated_at": "2026-12-19T10:34:44Z",
   "targets": [
     {
       "name": "1C",
@@ -8,13 +8,12 @@
       "group": "1c",
       "status": "up",
       "status_code": 200,
-      "response_ms": 698,
+      "response_ms": 508,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -213,6 +212,7 @@
         "up",
         "up",
         "up",
+        "up",
         "up"
       ]
     },
@@ -221,12 +221,12 @@
       "url": "https://avtoscan42.ru",
       "type": "http",
       "group": "main",
-      "status": "slow",
+      "status": "up",
       "status_code": 200,
-      "response_ms": 2193,
+      "response_ms": 1619,
       "ssl_days_left": null,
       "error": null,
-      "last_down": "2026-12-18T23:59:20Z",
+      "last_down": null,
       "maintenance": false,
       "history": [
         "up",
@@ -235,7 +235,6 @@
         "up",
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -428,7 +427,8 @@
         "up",
         "up",
         "slow",
-        "slow"
+        "slow",
+        "up"
       ]
     },
     {
@@ -439,7 +439,7 @@
       "status": "up",
       "status_code": null,
       "response_ms": null,
-      "ssl_days_left": 126,
+      "ssl_days_left": 125,
       "error": null,
       "last_down": null,
       "maintenance": false,
@@ -653,13 +653,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 599,
+      "response_ms": 184,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -821,6 +820,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
@@ -868,7 +868,7 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1131,
+      "response_ms": 781,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
@@ -973,7 +973,6 @@
         "up",
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -1071,6 +1070,7 @@
         "up",
         "up",
         "down",
+        "up",
         "up",
         "up",
         "up"
