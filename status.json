@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-12-20T12:55:25Z",
+  "updated_at": "2026-12-20T17:39:03Z",
   "targets": [
     {
       "name": "1C",
       "url": "http://95.190.201.194:16231/UTKEM",
       "type": "http",
       "group": "1c",
-      "status": "slow",
+      "status": "up",
       "status_code": 200,
-      "response_ms": 2173,
+      "response_ms": 785,
       "ssl_days_left": null,
       "error": null,
-      "last_down": "2026-12-20T12:55:17Z",
+      "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -213,7 +212,8 @@
         "up",
         "up",
         "up",
-        "slow"
+        "slow",
+        "up"
       ]
     },
     {
@@ -223,13 +223,12 @@
       "group": "main",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1632,
+      "response_ms": 1821,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "slow",
         "up",
         "up",
         "slow",
@@ -422,6 +421,7 @@
         "up",
         "slow",
         "slow",
+        "up",
         "up",
         "up",
         "up",
@@ -653,13 +653,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 716,
+      "response_ms": 692,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -858,6 +857,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up"
       ]
     },
@@ -868,7 +868,7 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1425,
+      "response_ms": 1853,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
@@ -966,7 +966,6 @@
         "up",
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -1069,6 +1068,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
