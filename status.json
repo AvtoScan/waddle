@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:19:22Z",
+  "updated_at": "2026-12-20T06:43:33Z",
   "targets": [
     {
       "name": "1C",
@@ -8,13 +8,12 @@
       "group": "1c",
       "status": "up",
       "status_code": 200,
-      "response_ms": 622,
+      "response_ms": 642,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -213,6 +212,7 @@
         "slow",
         "up",
         "up",
+        "up",
         "up"
       ]
     },
@@ -223,14 +223,13 @@
       "group": "main",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1756,
+      "response_ms": 1751,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -424,6 +423,7 @@
         "up",
         "slow",
         "slow",
+        "up",
         "up",
         "up",
         "up",
@@ -651,15 +651,14 @@
       "url": "https://account.avtoscan42.ru",
       "type": "http",
       "group": "external",
-      "status": "up",
+      "status": "slow",
       "status_code": 200,
-      "response_ms": 704,
+      "response_ms": 2666,
       "ssl_days_left": null,
       "error": null,
-      "last_down": null,
+      "last_down": "2026-12-20T06:43:32Z",
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -858,7 +857,8 @@
         "up",
         "up",
         "up",
-        "up"
+        "up",
+        "slow"
       ]
     },
     {
@@ -868,7 +868,7 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1347,
+      "response_ms": 1420,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
@@ -968,7 +968,6 @@
         "up",
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -1071,6 +1070,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up"
