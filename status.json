@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-12-23T09:14:13Z",
+  "updated_at": "2026-12-23T16:44:29Z",
   "targets": [
     {
       "name": "1C",
       "url": "http://95.190.201.194:16231/UTKEM",
       "type": "http",
       "group": "1c",
-      "status": "up",
+      "status": "slow",
       "status_code": 200,
-      "response_ms": 694,
+      "response_ms": 2405,
       "ssl_days_left": null,
       "error": null,
-      "last_down": null,
+      "last_down": "2026-12-23T16:44:19Z",
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -213,7 +212,8 @@
         "up",
         "up",
         "up",
-        "up"
+        "up",
+        "slow"
       ]
     },
     {
@@ -223,14 +223,13 @@
       "group": "main",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1731,
+      "response_ms": 1651,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -424,6 +423,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
@@ -651,15 +651,14 @@
       "url": "https://account.avtoscan42.ru",
       "type": "http",
       "group": "external",
-      "status": "up",
+      "status": "slow",
       "status_code": 200,
-      "response_ms": 794,
+      "response_ms": 2680,
       "ssl_days_left": null,
       "error": null,
-      "last_down": null,
+      "last_down": "2026-12-23T16:44:27Z",
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -858,7 +857,8 @@
         "up",
         "up",
         "up",
-        "up"
+        "up",
+        "slow"
       ]
     },
     {
@@ -868,7 +868,7 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1489,
+      "response_ms": 1423,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
@@ -954,7 +954,6 @@
         "up",
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -1071,6 +1070,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up"
