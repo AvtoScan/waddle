@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:10:17Z",
+  "updated_at": "2026-12-26T14:12:54Z",
   "targets": [
     {
       "name": "1C",
@@ -8,13 +8,12 @@
       "group": "1c",
       "status": "up",
       "status_code": 200,
-      "response_ms": 710,
+      "response_ms": 864,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -213,6 +212,7 @@
         "up",
         "up",
         "up",
+        "up",
         "up"
       ]
     },
@@ -223,7 +223,7 @@
       "group": "main",
       "status": "slow",
       "status_code": 200,
-      "response_ms": 2099,
+      "response_ms": 2064,
       "ssl_days_left": null,
       "error": null,
       "last_down": "2026-12-26T07:10:13Z",
@@ -231,7 +231,6 @@
       "history": [
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -428,6 +427,7 @@
         "up",
         "slow",
         "up",
+        "slow",
         "slow"
       ]
     },
@@ -439,7 +439,7 @@
       "status": "up",
       "status_code": null,
       "response_ms": null,
-      "ssl_days_left": 119,
+      "ssl_days_left": 118,
       "error": null,
       "last_down": null,
       "maintenance": false,
@@ -653,13 +653,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 816,
+      "response_ms": 722,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -848,6 +847,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
@@ -868,7 +868,7 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1314,
+      "response_ms": 1726,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
@@ -942,7 +942,6 @@
         "up",
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -1059,6 +1058,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
