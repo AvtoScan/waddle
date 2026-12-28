@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T00:01:35Z",
+  "updated_at": "2026-12-28T06:12:35Z",
   "targets": [
     {
       "name": "1C",
@@ -8,13 +8,12 @@
       "group": "1c",
       "status": "up",
       "status_code": 200,
-      "response_ms": 528,
+      "response_ms": 677,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -213,6 +212,7 @@
         "up",
         "up",
         "up",
+        "up",
         "up"
       ]
     },
@@ -223,7 +223,7 @@
       "group": "main",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1562,
+      "response_ms": 1869,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
@@ -238,7 +238,6 @@
         "up",
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -427,6 +426,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up"
       ]
@@ -653,13 +653,12 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 581,
+      "response_ms": 782,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
       "maintenance": false,
       "history": [
-        "up",
         "up",
         "up",
         "up",
@@ -858,6 +857,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up"
       ]
     },
@@ -868,7 +868,7 @@
       "group": "external",
       "status": "up",
       "status_code": 200,
-      "response_ms": 1189,
+      "response_ms": 1356,
       "ssl_days_left": null,
       "error": null,
       "last_down": null,
@@ -934,7 +934,6 @@
         "up",
         "up",
         "up",
-        "up",
         "slow",
         "up",
         "up",
@@ -1051,6 +1050,7 @@
         "up",
         "up",
         "slow",
+        "up",
         "up",
         "up",
         "up",
